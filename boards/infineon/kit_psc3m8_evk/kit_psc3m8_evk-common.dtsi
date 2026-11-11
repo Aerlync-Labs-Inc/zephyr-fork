@@ -24,6 +24,7 @@
 		led5 = &user_led5;
 		sw0 = &user_bt0;
 		sw1 = &user_bt1;
+		watchdog0 = &watchdog0;
 	};
 
 	leds {
@@ -116,6 +117,10 @@ uart2: &scb2 {
 	clocks = <&peri0_group3_8bit_0>;
 	pinctrl-0 = <&p3_3_scb2_uart_tx &p3_4_scb2_uart_rx &p3_2_scb2_uart_rts &p3_1_scb2_uart_cts>;
 	pinctrl-names = "default";
+	status = "okay";
+};
+
+&watchdog0 {
 	status = "okay";
 };
 
